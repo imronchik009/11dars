@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CS:GO Uzbekistan</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #fff;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background: #111;
+    }
+
+    header .left img {
+      height: 40px;
+    }
+
+    header .right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .hero {
+      position: relative;
+      text-align: center;
+      background: url("bg.jpg") no-repeat center/cover;
+      padding: 40px 0;
+    }
+
+    .hero h2 {
+      background: yellow;
+      color: black;
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .players {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .players .card {
+      background: #222;
+      border-radius: 10px;
+      overflow: hidden;
+      width: 200px;
+      text-align: center;
+    }
+
+    .players .card img {
+      width: 100%;
+      display: block;
+    }
+
+    .players .card p {
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    .info {
+      background: #111;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .info h3 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .info img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .info p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .read-more {
+      margin-top: 20px;
+    }
+
+    .read-more button {
+      background: yellow;
+      color: black;
+      border: none;
+      padding: 10px 20px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer img {
+      height: 30px;
+      margin: 0 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="left">
+      <img src="https://seeklogo.com/images/C/csgo-logo-CAA0A4D48A-seeklogo.com.png" alt="Logo">
+    </div>
+    <div class="right">
+      <button style="background:blue; color:white; padding:6px 12px; border:none; border-radius:6px;">PLAY FOR FREE</button>
+      <span>MONTHLY PLAYER 28,575,516</span>
+      <select>
+        <option>EN</option>
+        <option>RU</option>
+        <option>UZ</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>BEST PLAYERS IN THE WORLD</h2>
+    <div class="players">
+      <div class="card">
+        <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRsMtsPWy-gf5Z6JT_H90RjdfVtnH0oq1WzKKfX0T5_R0Oit9-_Fm2H5VfrQiqqVqql52QqgfcmjyKzgYw" alt="S1mple">
+        <p>S1MPLE</p>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcThA9g5Xg4RTNGe549YSRkNq4kcUNfWekcVRdr6X2snoFMmjM858mP2d50Skj8gunmaAD78PHOm-q2pf5c" alt="Zywoo">
+        <p>ZYWOO</p>
+      </div>
+      <div class="card">
+        <img src="https://img-cdn.hltv.org/playerbodyshot/Ixkh35BQq0Gtp3UiQgmx-A.png?ixlib=java-2.1.0&w=400&s=43b014d57d1cfd4a7bda2d77fdcbd37c" alt="Niko">
+        <p>NIKO</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Info Section -->
+  <section class="info">
+    <h3>Information</h3>
+    <img src="https://www.spot.uz/media/img/2023/07/BoUTnN16896826031057_b.jpg" alt="Uzbekistan Team">
+    <p>
+      Uzbekistan e-sportsmen reached the semi-finals of the world championship in the computer game CS:GO (IESF World Esports Championship 2023).
+      The team went through the group stage without a single defeat, and defeated Hungary in the quarterfinals.
+    </p>
+    <div class="read-more">
+      <button>Read more</button>
+    </div>
+    <img src="https://cdn1.img.sputniknews.uz/img/07e7/07/12/36947223_0:0:1920:1080_1920x0_80_0_0_24186d4ae48e2f6dc72630f6c3f58ce5.png" alt="Gameplay">
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <img src="https://similarpng.com/_next/image?url=https%3A%2F%2Fimage.similarpng.com%2Ffile%2Fsimilarpng%2Fvery-thumbnail%2F2021%2F10%2FTelegram-icon-on-transparent-background-PNG.png&w=3840&q=75" alt="Telegram">
+    <img src="https://i.pinimg.com/736x/3d/74/f9/3d74f98793e06e413eb658b769633cd7.jpg" alt="Instagram">
+    <img src="https://i.pinimg.com/736x/4a/4c/22/4a4c224a0c6667178bebdfa3b6bdb92b.jpg" alt="Facebook">
+    <p>© CS:GO</p>
+  </footer>
+</body>
+</html>
